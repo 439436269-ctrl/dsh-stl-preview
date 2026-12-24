@@ -1,7 +1,7 @@
 {
   "name": "dsh-stl-preview",
-  "version": "0.1.2",
-  "description": "[DSH 0.3.0-rc.3 ✓] Preview STL meshes inside DeepSeek Harness: the right-Sidebar document preview renders the triangles in a dependency-free WebGL viewport and reports size, volume, surface area and watertightness.",
+  "version": "0.1.3",
+  "description": "[DSH 0.4.0-alpha.1 ✓] Preview STL meshes inside DeepSeek Harness: the right-Sidebar document preview renders the triangles in a dependency-free WebGL viewport and reports size, volume, surface area and watertightness.",
   "type": "module",
   "license": "MIT",
   "author": "439436269-ctrl",
@@ -34,7 +34,7 @@
     "node": ">=22"
   },
   "peerDependencies": {
-    "@deepseek-ai/cordis": "^4.0.1"
+    "@deepseek-ai/cordis": "^4.0.1 || ^4.2.2-alpha.3"
   },
   "dsh": {
     "bundle": {
@@ -54,7 +54,8 @@
         "0.2.0-rc.2": "compatible",
         "0.2.1-rc.2": "compatible",
         "0.3.0-rc.2": "compatible",
-        "0.3.0-rc.3": "compatible"
+        "0.3.0-rc.3": "compatible",
+        "0.4.0-alpha.1": "compatible"
       }
     }
   },
